@@ -1,0 +1,50 @@
+:root {
+  font-family: "Avenir Next", "Segoe UI", sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #201a16;
+  background:
+    radial-gradient(circle at top left, rgba(192, 215, 199, 0.55), transparent 32%),
+    radial-gradient(circle at top right, rgba(230, 195, 168, 0.35), transparent 26%),
+    linear-gradient(180deg, #f7f0e4 0%, #f1e7d7 100%);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  --font-display: "Baskerville", "Palatino Linotype", serif;
+  --ink-strong: #231c17;
+  --ink-soft: #5d574f;
+  --ink-muted: #7a7268;
+  --line-soft: rgba(116, 98, 74, 0.18);
+  --line-strong: rgba(112, 87, 60, 0.32);
+  --accent-strong: #b6552d;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  min-width: 320px;
+}
+
+button,
+select,
+input {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+}
+
+.leaflet-container {
+  background: #ece4d5;
+}
